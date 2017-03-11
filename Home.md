@@ -1,4 +1,4 @@
 Welcome to the detroit wiki!
 
-- [Detroit API]()
-- [ERD Diagram]()
+- [Detroit API](Detroit-API)
+- [ERD Diagram](ERD-Diagram)
